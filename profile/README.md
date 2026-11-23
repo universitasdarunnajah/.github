@@ -1,45 +1,50 @@
 ## Selamat Datang di Universitas Darunnajah 👋
 
-Selamat datang di **GitHub@UniversitasDarunnajah**! Di [Universitas Darunnajah](https://github.com/universitasdarunnajah), kami percaya bahwa dengan pikiran terbuka, sikap terbuka, dan ilmu terbuka, kita dapat menciptakan solusi yang berdampak positif bagi kita semua. Saat ini, teknologi, data, dan perangkat lunak merupakan pondasi penting dari solusi-solusi ini. GitHub ini adalah tempat kami, staf akademik dan administratisi, mengembangkan dan berbagi kode, perangkat lunak, dan lainnya. Anda diundang untuk berkontribusi pada proyek-proyek ini dan bergabung untuk menciptakan dunia yang lebih baik.
+Selamat datang di **GitHub@UniversitasDarunnajah**!
+
+Di [Universitas Darunnajah](https://github.com/universitasdarunnajah), kami percaya bahwa dengan pikiran terbuka, sikap terbuka, dan ilmu terbuka, kita dapat menciptakan solusi yang berdampak positif bagi kita semua. Saat ini, teknologi, data, dan perangkat lunak merupakan pondasi penting dari solusi-solusi tersebut.
+
+GitHub ini adalah tempat kami, sivitas akademik, mengembangkan dan berbagi kode, perangkat lunak, dan lainnya. Semua sivitas akademik Universitas Darunnajah diundang untuk berkontribusi pada proyek-proyek ini dan bergabung menciptakan dunia yang lebih baik.
+
+---
 
 <details>
-	<summary>:key: Saya bekerja di Universitas Darunnajah dan ingin akses!</summary>
-	<br>
-	<ul>
-    <p>**GitHub@UniversitasDarunnajah** terbuka untuk semua peneliti, dosen, dan karyawan Universitas Darunnajah. Anda dapat mengaksesnya dengan menggunakan akun surel kampus Anda dengan domain darunnajah.ac.id. Setelah menjadi anggota, Anda dapat membuat <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories">Repositories</a> dan <a href="https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams">Teams</a> di bawah organisasi GitHub UDN. Instruksi langkah demi langkah dapat ditemukan dalam panduan <a href="https://github.com/universitasdarunnajah/memulai">Getting Started with *GitHub@UniversitasDarunnajah*</a>.
-    </p>
-    <p>
-      Belum berpengalaman dengan Git dan GitHub? Ada banyak sumber daya di internet untuk <a href="https://github.com/universitasdarunnajah/memulai#belajar-git">belajar bekerja dengan Git dan GitHub</a>. Lebih suka workshop? Workshop <a href="https://bpti.darunnajah.ac.id/">Praktik Terbaik untuk Menulis Kode yang Dapat Direproduksi</a> dari Badan Pengelola Teknologi Informasi merupakan titik awal yang bagus.
-    </p>
-    <p>
-     Program GitHub Education memberikan manfaat (alat pengembang gratis seperti GitHub Copilot) bagi mahasiswa dan dosen. Anda dapat meminta Paket Pengembang Mahasiswa dengan mengirim email ke digital@darunnajah.ac.id. Peneliti  dan staf tetap dapat mengajukan manfaat sebagai dosen melalui <a href="https://education.github.com/teachers">GitHub Education</a>.
-    </p>		
-	</ul>
+<summary>🔑 <strong>Saya bekerja di Universitas Darunnajah dan ingin akses!</strong></summary>
+
+<br>
+
+**GitHub@UniversitasDarunnajah** terbuka untuk semua peneliti, dosen, dan karyawan Universitas Darunnajah. Anda dapat mengaksesnya menggunakan akun surel kampus dengan domain `darunnajah.ac.id`.
+
+Setelah menjadi anggota, Anda dapat membuat [Repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) dan [Teams](https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams) di bawah organisasi GitHub UDN. Instruksi langkah demi langkah tersedia di panduan [Getting Started with GitHub@UniversitasDarunnajah](https://github.com/universitasdarunnajah/memulai).
+
+**Belum berpengalaman dengan Git dan GitHub?** Ada banyak sumber belajar di internet, mulai dari [belajar bekerja dengan Git dan GitHub](https://github.com/universitasdarunnajah/memulai#belajar-git). Lebih suka workshop? Workshop [Praktik Terbaik untuk Menulis Kode yang Dapat Direproduksi](https://bpti.darunnajah.ac.id/) dari Badan Pengelola Teknologi Informasi adalah titik awal yang bagus.
+
+**Manfaat GitHub Education:** Program ini memberikan alat pengembang gratis seperti GitHub Copilot bagi mahasiswa dan dosen.
+
+- Mahasiswa dapat meminta Paket Pengembang Mahasiswa melalui email ke digital@darunnajah.ac.id.
+- Peneliti dan staf tetap dapat mengajukan manfaat sebagai dosen melalui [GitHub Education](https://education.github.com/teachers).
+
 </details>
 
 <details>
-	<summary>:key: Saya berkuliah di Universitas Darunnajah dan ingin menggunakan GitHub!</summary>
-	<br>
-	<ul>
-    <p>Untuk mengajukan manfaat bagi mahasiswa (<a href="https://education.github.com/pack">Paket Pengembang Mahasiswa</a>, <a href="https://docs.github.com/en/get-started/learning-about-github/githubs-products#github-pro">GitHub Pro</a>, dan <a href="https://docs.github.com/en/copilot">GitHub Copilot</a>), kirim email ke digital@darunnajah.ac.id.
-    </p>
-    <p>
-      Belum berpengalaman dengan Git dan GitHub? Ada banyak sumber daya di internet untuk belajar bekerja dengan Git dan GitHub. Periksa <a href="https://github.com/universitasdarunnajah/praktik-terbaik">repositori praktik terbaik</a> kami sebagai titik awal.
-    </p>
-    <p>
-    Mahasiswa tidak memenuhi syarat untuk menjadi anggota penuh di github.com/UniversitasDarunnajah, tetapi dapat diundang sebagai 'kolaborator eksternal' ke <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories">Repositories</a> proyek oleh administrator repositori (misalnya, pembuat repositori). Administrator repositori dapat memberikan akses penuh kepada mahasiswa ke repositori termasuk <a href="https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization">izin menulis dan admin</a>, jika diperlukan. </p>
-	</ul>
+<summary>🎓 <strong>Saya berkuliah di Universitas Darunnajah dan ingin menggunakan GitHub!</strong></summary>
+
+<br>
+
+Untuk mengajukan manfaat bagi mahasiswa ([Paket Pengembang Mahasiswa](https://education.github.com/pack), [GitHub Pro](https://docs.github.com/en/get-started/learning-about-github/githubs-products#github-pro), dan [GitHub Copilot](https://docs.github.com/en/copilot)), kirim email ke digital@darunnajah.ac.id.
+
+**Belum berpengalaman dengan Git dan GitHub?** Ada banyak sumber belajar di internet. Periksa [repositori praktik terbaik](https://github.com/universitasdarunnajah/praktik-terbaik) kami sebagai titik awal.
+
+**Keanggotaan:** Mahasiswa tidak memenuhi syarat menjadi anggota penuh di github.com/UniversitasDarunnajah, tetapi dapat diundang sebagai *kolaborator eksternal* ke [Repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) proyek oleh administrator repositori (misalnya pembuat repositori). Administrator dapat memberikan akses penuh, termasuk [izin menulis dan admin](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization), jika diperlukan.
+
 </details>
-
-
 
 <!--
+Ide pengembangan README:
 
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+🙋 Pengantar singkat: tentang organisasi ini
+🌈 Panduan kontribusi: bagaimana komunitas dapat terlibat
+👩‍💻 Sumber daya: tautan dokumentasi dan informasi penting lainnya
+🧙 Pelajari lebih lanjut tentang Markdown:
+https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 -->
